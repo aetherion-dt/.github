@@ -2,6 +2,8 @@
   <a href="https://atrn.ai/en/"><img src="https://atrn.ai/img/og-en.jpg" alt="Aetherion — Run buildings like software." width="100%"></a>
 </p>
 
+<p align="center"><b>English</b> · <a href="https://github.com/aetherion-dt/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/aetherion-dt/.github/blob/main/profile/README.ja.md">日本語</a></p>
+
 <p align="center">
   <b>BIM · Energy Simulation · Digital Twin</b><br>
   Aetherion builds <b>FACADE</b>, a building digital twin platform, and delivers BIM production and EnergyPlus-based energy simulation as one team. Seoul, Korea.
@@ -32,5 +34,3 @@ MOLIT AX-Sprint Pavilion, **booth 36111**, LVCC South Hall 2, Las Vegas · Jan 6
 
 ### Read more
 [BIM to digital twin](https://atrn.ai/en/insights/bim-to-digital-twin/) · [Digital twin checklist](https://atrn.ai/en/insights/digital-twin-checklist/) · [Building data glossary](https://atrn.ai/en/insights/building-data-glossary/)
-
-<sub>한국어: <a href="https://atrn.ai/">atrn.ai</a> · 日本語: <a href="https://atrn.ai/ja/">atrn.ai/ja</a></sub>
