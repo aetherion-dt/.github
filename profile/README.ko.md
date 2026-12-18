@@ -19,6 +19,33 @@
 
 ---
 
+## 오픈소스 실험실
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
+<a href="https://github.com/aetherion-dt/acoustic-studio"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="가상 공간의 반사음 경로와 분포"></a>
+<p>3D 공간에서 의자를 옮겨 보세요. 같은 기타 연주가 자리마다 어떻게 다르게 들리는지 비교할 수 있습니다.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/aetherion-dt/aetherion-edge-vision">Edge Vision</a></h3>
+<a href="https://vision.atrn.ai/watch.html?lang=ko"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/aetherion-edge-vision/main/docs/images/watch.ko.jpg" alt="주차장 영상에서 두 모델의 사람 검출 결과 비교"></a>
+<p>같은 영상에서 두 AI 모델이 찾은 사람 수를 비교하고, 결과가 달라지는 다음 장면으로 이동해 보세요.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/aetherion-dt/acoustic-studio/raw/refs/heads/main/Acoustic-Studio.html">오프라인 데모 다운로드 ↓</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">코드</a><br>
+<sub>저장한 HTML 파일은 데스크톱 Chrome에서 열어 주세요.</sub>
+</td>
+<td valign="top">
+<b><a href="https://vision.atrn.ai/watch.html?lang=ko">네 장면 비교하기 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">코드</a><br>
+<sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.ko.md">영상 출처</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+</td>
+</tr>
+</table>
+
 ### 하는 일
 - **설계 파일에서 운영 화면까지.** BIM 모델이 실시간 운영 화면이 됩니다. 설비·센서·알림 위치를 3D로 보여 줍니다.
 - **건물에 묻습니다.** AI가 건물에 관한 질문에 답하고, 답의 근거가 된 설비와 데이터를 3D로 보여 줍니다.
