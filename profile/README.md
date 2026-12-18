@@ -25,7 +25,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://github.com/aetherion-dt/acoustic-studio"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="Simulated sound paths and reflection map"></a>
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="Simulated sound paths and reflection map"></a>
 <p>Move a chair in a 3D room. Listen to the same guitar phrase from two seats and compare the reflections.</p>
 </td>
 <td width="50%" valign="top">
@@ -36,8 +36,8 @@
 </tr>
 <tr>
 <td valign="top">
-<b><a href="https://github.com/aetherion-dt/acoustic-studio/raw/refs/heads/main/Acoustic-Studio.html">Download offline demo ↓</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">Code</a><br>
-<sub>Open the saved HTML file in desktop Chrome.</sub>
+<b><a href="https://acoustic.atrn.ai/">Open live demo ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">Code</a><br>
+<sub>Press play, then change the wall material. Use EN to switch to English.</sub>
 </td>
 <td valign="top">
 <b><a href="https://vision.atrn.ai/watch.html?lang=en">Compare four scenes ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">Code</a><br>

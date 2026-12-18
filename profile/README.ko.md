@@ -25,7 +25,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://github.com/aetherion-dt/acoustic-studio"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="가상 공간의 반사음 경로와 분포"></a>
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="가상 공간의 반사음 경로와 분포"></a>
 <p>3D 공간에서 의자를 옮겨 보세요. 같은 기타 연주가 자리마다 어떻게 다르게 들리는지 비교할 수 있습니다.</p>
 </td>
 <td width="50%" valign="top">
@@ -36,8 +36,8 @@
 </tr>
 <tr>
 <td valign="top">
-<b><a href="https://github.com/aetherion-dt/acoustic-studio/raw/refs/heads/main/Acoustic-Studio.html">오프라인 데모 다운로드 ↓</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">코드</a><br>
-<sub>저장한 HTML 파일은 데스크톱 Chrome에서 열어 주세요.</sub>
+<b><a href="https://acoustic.atrn.ai/">웹에서 바로 체험 ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">코드</a><br>
+<sub>재생을 누르고 벽 재질을 바꿔 잔향을 비교해 보세요.</sub>
 </td>
 <td valign="top">
 <b><a href="https://vision.atrn.ai/watch.html?lang=ko">네 장면 비교하기 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">코드</a><br>

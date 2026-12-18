@@ -25,7 +25,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://github.com/aetherion-dt/acoustic-studio"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="室内の反射音の経路と分布"></a>
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="室内の反射音の経路と分布"></a>
 <p>3Dの部屋で椅子を動かし、同じギターの音が座る場所によってどう変わるか聴き比べてみてください。</p>
 </td>
 <td width="50%" valign="top">
@@ -36,8 +36,8 @@
 </tr>
 <tr>
 <td valign="top">
-<b><a href="https://github.com/aetherion-dt/acoustic-studio/raw/refs/heads/main/Acoustic-Studio.html">オフラインデモをダウンロード ↓</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">コード</a><br>
-<sub>保存したHTMLファイルはパソコンのChromeで開いてください。</sub>
+<b><a href="https://acoustic.atrn.ai/">ブラウザで試す ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">コード</a><br>
+<sub>再生して壁の素材を変え、響きを比べてみましょう。画面は韓国語・英語に対応しています。</sub>
 </td>
 <td valign="top">
 <b><a href="https://vision.atrn.ai/watch.html?lang=ja">4つの場面を比較 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">コード</a><br>
