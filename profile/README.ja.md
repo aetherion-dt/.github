@@ -19,32 +19,29 @@
 
 ---
 
-## オープンソースの実験室
+## Aetherion Labs
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="室内の反射音の経路と分布"></a>
-<p>3Dの部屋で椅子を動かし、同じギターの音が座る場所によってどう変わるか聴き比べてみてください。</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/aetherion-edge-vision">Edge Vision</a></h3>
+ブラウザで実験を試し、ソースコードを確認できます。
+
+### 01　Acoustic Studio
+
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/acoustic-studio/main/acoustic-v26.png" alt="Acoustic Studio · V26"></a>
+
+**部屋の響きを変更前と変更後で比べましょう。** スマホを固定し、3回の測定結果を保存します。カーテンを閉めてもう一度測り、3Dでスピーカーや吸音パネルの配置を比較できます。
+
+<b><a href="https://acoustic.atrn.ai/">ブラウザで試す ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">コード</a><br> <a href="https://github.com/aetherion-dt/acoustic-studio#japanese-guide">スマホでの使い方</a>
+
+<sub>右上の EN → Measure → Phone only を選びます。同一端末での相対比較用です。</sub>
+
+### 02　Edge Vision
+
 <a href="https://vision.atrn.ai/watch.html?lang=ja"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/aetherion-edge-vision/main/docs/images/watch.ja.jpg" alt="駐車場の映像で2つのモデルの人物検出結果を比較"></a>
+
 <p>同じ映像で2つのAIモデルが検出した人数を比べ、結果が異なる次の場面に移動できます。</p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<b><a href="https://acoustic.atrn.ai/">ブラウザで試す ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">コード</a><br>
-<sub>再生して壁の素材を変え、響きを比べてみましょう。画面は韓国語・英語に対応しています。</sub>
-</td>
-<td valign="top">
+
 <b><a href="https://vision.atrn.ai/watch.html?lang=ja">4つの場面を比較 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">コード</a><br>
+
 <sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.ja.md">映像出典</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</td>
-</tr>
-</table>
 
 ### 私たちの仕事
 - **設計ファイルから運用画面へ。** BIMモデルがそのまま運用画面になり、設備・センサー・アラートの位置を3Dで示します。

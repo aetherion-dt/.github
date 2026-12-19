@@ -19,32 +19,29 @@
 
 ---
 
-## Open source experiments
+## Aetherion Labs
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="Simulated sound paths and reflection map"></a>
-<p>Move a chair in a 3D room. Listen to the same guitar phrase from two seats and compare the reflections.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/aetherion-edge-vision">Edge Vision</a></h3>
+Two browser experiments. Open a demo or explore the code.
+
+### 01　Acoustic Studio
+
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/acoustic-studio/main/acoustic-v26.png" alt="Acoustic Studio · V26"></a>
+
+**Compare your room before and after a change.** Keep your phone still, run three sweeps and pin the result. Close the curtains and check again. In 3D, compare speaker positions and preview an absorber.
+
+<b><a href="https://acoustic.atrn.ai/">Open live demo ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">Code</a><br> <a href="https://github.com/aetherion-dt/acoustic-studio#english-guide">Mobile guide</a>
+
+<sub>Select EN → Measure → Phone only. Relative readings depend on the device.</sub>
+
+### 02　Edge Vision
+
 <a href="https://vision.atrn.ai/watch.html?lang=en"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/aetherion-edge-vision/main/docs/images/watch.jpg" alt="Two models detecting people in a parking lot"></a>
+
 <p>Compare two AI models on the same video frame. Jump to the next moment when their person counts differ.</p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<b><a href="https://acoustic.atrn.ai/">Open live demo ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">Code</a><br>
-<sub>Press play, then change the wall material. Use EN to switch to English.</sub>
-</td>
-<td valign="top">
+
 <b><a href="https://vision.atrn.ai/watch.html?lang=en">Compare four scenes ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">Code</a><br>
+
 <sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.md">Video source</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</td>
-</tr>
-</table>
 
 ### What we do
 - **From design file to operations.** A BIM model becomes a live operations view: equipment, sensors and alerts located in 3D.

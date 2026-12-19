@@ -19,32 +19,29 @@
 
 ---
 
-## 오픈소스 실험실
+## Aetherion Labs
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/acoustic-studio">Acoustic Studio</a></h3>
-<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/.github/main/profile/acoustic-studio.png" alt="가상 공간의 반사음 경로와 분포"></a>
-<p>3D 공간에서 의자를 옮겨 보세요. 같은 기타 연주가 자리마다 어떻게 다르게 들리는지 비교할 수 있습니다.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/aetherion-dt/aetherion-edge-vision">Edge Vision</a></h3>
+설치 없이 웹에서 실험하고 소스 코드를 살펴보세요.
+
+### 01　Acoustic Studio
+
+<a href="https://acoustic.atrn.ai/"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/acoustic-studio/main/acoustic-v26.png" alt="Acoustic Studio · V26"></a>
+
+**내 방의 울림을 바꾸기 전과 후로 비교하세요.** 휴대폰을 고정하고 세 번 측정한 결과를 저장하세요. 커튼을 닫고 다시 확인한 뒤, 3D에서 스피커 위치와 흡음 패널 배치를 비교해 보세요.
+
+<b><a href="https://acoustic.atrn.ai/">웹에서 바로 체험 ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">코드</a><br> <a href="https://github.com/aetherion-dt/acoustic-studio#korean-guide">휴대폰 사용법</a>
+
+<sub>측정 → 휴대폰만을 선택하세요. 같은 기기에서의 상대 비교용입니다.</sub>
+
+### 02　Edge Vision
+
 <a href="https://vision.atrn.ai/watch.html?lang=ko"><img width="100%" src="https://raw.githubusercontent.com/aetherion-dt/aetherion-edge-vision/main/docs/images/watch.ko.jpg" alt="주차장 영상에서 두 모델의 사람 검출 결과 비교"></a>
+
 <p>같은 영상에서 두 AI 모델이 찾은 사람 수를 비교하고, 결과가 달라지는 다음 장면으로 이동해 보세요.</p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<b><a href="https://acoustic.atrn.ai/">웹에서 바로 체험 ↗</a></b> · <a href="https://github.com/aetherion-dt/acoustic-studio">코드</a><br>
-<sub>재생을 누르고 벽 재질을 바꿔 잔향을 비교해 보세요.</sub>
-</td>
-<td valign="top">
+
 <b><a href="https://vision.atrn.ai/watch.html?lang=ko">네 장면 비교하기 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">코드</a><br>
+
 <sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.ko.md">영상 출처</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</td>
-</tr>
-</table>
 
 ### 하는 일
 - **설계 파일에서 운영 화면까지.** BIM 모델이 실시간 운영 화면이 됩니다. 설비·센서·알림 위치를 3D로 보여 줍니다.
