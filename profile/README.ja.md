@@ -21,7 +21,9 @@
 
 ## Aetherion Labs
 
-ブラウザで実験を試し、ソースコードを確認できます。
+**[エテリオン研究所を見る ↗](https://labs.atrn.ai/ja/)**
+
+ブラウザで3つの実験を試し、仕組みを学べます。Acoustic StudioとEdge Visionはソースコードも公開しています。
 
 ### 01　Acoustic Studio
 
@@ -42,6 +44,12 @@
 <b><a href="https://vision.atrn.ai/watch.html?lang=ja">4つの場面を比較 ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">コード</a><br>
 
 <sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.ja.md">映像出典</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+### 03　Open City
+
+バス路線を変更して、店舗と公共施設の両方に近いバス停を探します。シミュレーションでは距離を比較できますが、実際の横断の安全性は別途確認が必要です。
+
+**[都市シミュレーションを開く ↗](https://city.atrn.ai/)**
 
 ### 私たちの仕事
 - **設計ファイルから運用画面へ。** BIMモデルがそのまま運用画面になり、設備・センサー・アラートの位置を3Dで示します。

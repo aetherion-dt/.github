@@ -21,7 +21,9 @@
 
 ## Aetherion Labs
 
-Two browser experiments. Open a demo or explore the code.
+**[Explore Aetherion Labs ↗](https://labs.atrn.ai/?lang=en)**
+
+Try three browser experiments and read how they work. Source code is available for Acoustic Studio and Edge Vision.
 
 ### 01　Acoustic Studio
 
@@ -42,6 +44,12 @@ Two browser experiments. Open a demo or explore the code.
 <b><a href="https://vision.atrn.ai/watch.html?lang=en">Compare four scenes ↗</a></b> · <a href="https://github.com/aetherion-dt/aetherion-edge-vision">Code</a><br>
 
 <sub><a href="https://github.com/aetherion-dt/aetherion-edge-vision/blob/main/media/SOURCES.md">Video source</a> · MEVA KF1 · Kitware / IARPA · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+### 03　Open City
+
+Change a bus route and compare which stops are within walking distance of both shops and public facilities. The simulation measures proximity, not crossing safety.
+
+**[Explore the city ↗](https://city.atrn.ai/)**
 
 ### What we do
 - **From design file to operations.** A BIM model becomes a live operations view: equipment, sensors and alerts located in 3D.
