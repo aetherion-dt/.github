@@ -23,7 +23,7 @@
 
 **[에테리온 연구소 둘러보기 ↗](https://labs.atrn.ai/ko/)**
 
-브라우저에서 세 가지 실험을 체험하고 작동 원리를 살펴보세요. Acoustic Studio와 Edge Vision은 소스 코드도 공개합니다.
+브라우저에서 세 가지 실험을 체험하고 작동 원리를 살펴보세요. 세 실험 모두 소스 코드를 공개합니다.
 
 ### 01　Acoustic Studio
 
@@ -49,7 +49,7 @@
 
 버스 노선을 바꿔 상점과 공공시설이 모두 가까운 정류장을 찾아보세요. 모의실험에서 거리 조건을 비교할 수 있으며 실제 횡단 안전성은 별도로 확인해야 합니다.
 
-**[도시 시뮬레이션 열기 ↗](https://city.atrn.ai/)**
+**[도시 시뮬레이션 열기 ↗](https://city.atrn.ai/)** · [소스 코드](https://github.com/aetherion-dt/open-city-oss) · [지도·사진 출처](https://github.com/aetherion-dt/open-city-oss/blob/main/docs/notices/README.md)
 
 ### 하는 일
 - **설계 파일에서 운영 화면까지.** BIM 모델이 실시간 운영 화면이 됩니다. 설비·센서·알림 위치를 3D로 보여 줍니다.
