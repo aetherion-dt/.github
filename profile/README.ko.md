@@ -23,7 +23,7 @@
 
 **[에테리온 연구소 둘러보기 ↗](https://labs.atrn.ai/ko/)**
 
-브라우저에서 오픈소스 실험 6개를 실행해 보세요. 각 실험에는 재현 예시와 모델의 한계를 담았습니다.
+브라우저에서 오픈소스 실험 8개를 실행해 보세요. 각 실험에는 재현 예시와 모델의 한계를 담았습니다.
 
 ### 01　Acoustic Studio
 
@@ -67,6 +67,8 @@
 
 **[데모 열기 ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [실험 방법](https://labs.atrn.ai/ko/building-failure-lab/) · [소스 코드](https://github.com/aetherion-dt/building-failure-lab) · MIT
 
+[Air Quality Replay · 조리실 후드를 늦게 켜면?](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
+
 ### 06　Building Gym
 
 [![사람이 올 때 냉방을 켜면 얼마나 절약할까요?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
@@ -76,6 +78,22 @@
 [무선 조명 시뮬레이션 · 3D](https://labs.atrn.ai/demo/building-gym/lighting/twin.html) · [48,000](https://labs.atrn.ai/demo/building-gym/lighting/)
 
 **[데모 열기 ↗](https://labs.atrn.ai/demo/building-gym/)** · [실험 방법](https://labs.atrn.ai/ko/building-gym/) · [소스 코드](https://github.com/aetherion-dt/building-gym) · MIT
+
+### 07　Occupancy Engine
+
+[![공실일까요, 센서 결측일까요?](https://labs.atrn.ai/occupancy-engine.png)](https://labs.atrn.ai/demo/occupancy-engine/)
+
+**공실일까요, 센서 결측일까요?** 5개 층의 15분 단위 재실 추정값과 신호 누락 구간을 확인합니다.
+
+[Demo](https://labs.atrn.ai/demo/occupancy-engine/) · [Labs](https://labs.atrn.ai/ko/occupancy-engine/) · [GitHub](https://github.com/aetherion-dt/occupancy-engine) · MIT
+
+### 08　Room Intelligence
+
+[![7명이 화상 회의를 하려면?](https://labs.atrn.ai/room-intelligence.png)](https://labs.atrn.ai/demo/room-intelligence/visitor.html)
+
+**7명이 화상 회의를 하려면?** 인원과 설비, 시작 시간을 바꿔 가능한 회의실을 찾습니다.
+
+[Demo](https://labs.atrn.ai/demo/room-intelligence/visitor.html) · [Labs](https://labs.atrn.ai/ko/room-intelligence/) · [GitHub](https://github.com/aetherion-dt/room-intelligence) · MIT
 
 ### 하는 일
 - **설계 파일에서 운영 화면까지.** BIM 모델이 실시간 운영 화면이 됩니다. 설비·센서·알림 위치를 3D로 보여 줍니다.

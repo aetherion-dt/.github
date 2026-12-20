@@ -23,7 +23,7 @@
 
 **[Explore Aetherion Labs ↗](https://labs.atrn.ai/?lang=en)**
 
-Explore six open-source experiments in the browser. Each guide includes a reproducible example and the limits of the model.
+Explore eight open-source experiments in the browser. Each guide includes a reproducible example and the limits of the model.
 
 ### 01　Acoustic Studio
 
@@ -67,6 +67,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 **[Open demo ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [Guide](https://labs.atrn.ai/building-failure-lab/) · [Source code](https://github.com/aetherion-dt/building-failure-lab) · MIT
 
+[Air Quality Replay · What if the hood starts late?](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
+
 ### 06　Building Gym
 
 [![What does delayed cooling save?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
@@ -76,6 +78,22 @@ Change a bus route and compare which stops are within walking distance of both s
 [Lighting simulation (KO) · 3D](https://labs.atrn.ai/demo/building-gym/lighting/twin.html) · [48,000](https://labs.atrn.ai/demo/building-gym/lighting/)
 
 **[Open demo ↗](https://labs.atrn.ai/demo/building-gym/)** · [Guide](https://labs.atrn.ai/building-gym/) · [Source code](https://github.com/aetherion-dt/building-gym) · MIT
+
+### 07　Occupancy Engine
+
+[![Empty floor or missing data?](https://labs.atrn.ai/occupancy-engine.png)](https://labs.atrn.ai/demo/occupancy-engine/)
+
+**Empty floor or missing data?** Compare occupancy estimates across five floors at 15-minute intervals.
+
+[Demo](https://labs.atrn.ai/demo/occupancy-engine/) · [Labs](https://labs.atrn.ai/occupancy-engine/) · [GitHub](https://github.com/aetherion-dt/occupancy-engine) · MIT
+
+### 08　Room Intelligence
+
+[![Which room fits your team?](https://labs.atrn.ai/room-intelligence.png)](https://labs.atrn.ai/demo/room-intelligence/visitor.html)
+
+**Which room fits your team?** Find a room by time, capacity and equipment.
+
+[Demo](https://labs.atrn.ai/demo/room-intelligence/visitor.html) · [Labs](https://labs.atrn.ai/room-intelligence/) · [GitHub](https://github.com/aetherion-dt/room-intelligence) · MIT
 
 ### What we do
 - **From design file to operations.** A BIM model becomes a live operations view: equipment, sensors and alerts located in 3D.

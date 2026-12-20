@@ -23,7 +23,7 @@
 
 **[エテリオン研究所を見る ↗](https://labs.atrn.ai/ja/)**
 
-ブラウザで6つのオープンソース実験を試せます。各ガイドには再現手順とモデルの限界をまとめました。
+ブラウザで8つのオープンソース実験を試せます。各ガイドには再現手順とモデルの限界をまとめました。
 
 ### 01　Acoustic Studio
 
@@ -67,6 +67,8 @@
 
 **[デモを開く ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [ガイド](https://labs.atrn.ai/ja/building-failure-lab/) · [ソースコード](https://github.com/aetherion-dt/building-failure-lab) · MIT
 
+[Air Quality Replay · 厨房のフードを遅らせたら？](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
+
 ### 06　Building Gym
 
 [![人が来てから冷房を入れるとどうなる？](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
@@ -76,6 +78,22 @@
 [照明シミュレーション（韓国語） · 3D](https://labs.atrn.ai/demo/building-gym/lighting/twin.html) · [48,000](https://labs.atrn.ai/demo/building-gym/lighting/)
 
 **[デモを開く ↗](https://labs.atrn.ai/demo/building-gym/)** · [ガイド](https://labs.atrn.ai/ja/building-gym/) · [ソースコード](https://github.com/aetherion-dt/building-gym) · MIT
+
+### 07　Occupancy Engine
+
+[![空室か、センサーの欠測か？](https://labs.atrn.ai/occupancy-engine.png)](https://labs.atrn.ai/demo/occupancy-engine/)
+
+**空室か、センサーの欠測か？** 5フロアの在室推定と欠測を15分単位で確認します。
+
+[Demo](https://labs.atrn.ai/demo/occupancy-engine/) · [Labs](https://labs.atrn.ai/ja/occupancy-engine/) · [GitHub](https://github.com/aetherion-dt/occupancy-engine) · MIT
+
+### 08　Room Intelligence
+
+[![7人でビデオ会議を開ける部屋は？](https://labs.atrn.ai/room-intelligence.png)](https://labs.atrn.ai/demo/room-intelligence/visitor.html)
+
+**7人でビデオ会議を開ける部屋は？** 人数、設備、開始時刻から部屋を探します。
+
+[Demo](https://labs.atrn.ai/demo/room-intelligence/visitor.html) · [Labs](https://labs.atrn.ai/ja/room-intelligence/) · [GitHub](https://github.com/aetherion-dt/room-intelligence) · MIT
 
 ### 私たちの仕事
 - **設計ファイルから運用画面へ。** BIMモデルがそのまま運用画面になり、設備・センサー・アラートの位置を3Dで示します。
