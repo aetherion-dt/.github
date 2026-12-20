@@ -21,7 +21,7 @@
 
 ## Aetherion Labs
 
-運用シミュレーション · [4棟の照明を3Dで比較](https://labs.atrn.ai/demo/building-gym/lighting/studio.html) · [100フロアの換気障害](https://labs.atrn.ai/demo/building-failure-lab/campus/campus.html) · [在室推定と欠測](https://labs.atrn.ai/demo/occupancy-engine/campus/scale.html?role=desk) · [会議室600室を検索](https://labs.atrn.ai/demo/room-intelligence/campus/campus.html?role=staff) · [高層ビルの朝の混雑](https://labs.atrn.ai/demo/elevator-lab/campus/peak.html) · [空間別の騒音比較](https://acoustic.atrn.ai/rooms/?scale=campus&role=desk) · [街区の管理と現場点検](https://city.atrn.ai/?role=desk&scale=100)
+運用シミュレーション · [世界10か所の3D照明](https://labs.atrn.ai/demo/building-gym/lighting/studio.html) · [100フロアの換気障害](https://labs.atrn.ai/demo/building-failure-lab/campus/campus.html) · [在室推定と欠測](https://labs.atrn.ai/demo/occupancy-engine/campus/scale.html?role=desk) · [会議室600室を検索](https://labs.atrn.ai/demo/room-intelligence/campus/campus.html?role=staff) · [高層ビルの朝の混雑](https://labs.atrn.ai/demo/elevator-lab/campus/peak.html) · [空間別の騒音比較](https://acoustic.atrn.ai/rooms/?scale=campus&role=desk) · [街区の管理と現場点検](https://city.atrn.ai/?role=desk&scale=100)
 
 
 **[エテリオン研究所を見る ↗](https://labs.atrn.ai/ja/)**
