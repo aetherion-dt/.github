@@ -23,7 +23,7 @@
 
 **[에테리온 연구소 둘러보기 ↗](https://labs.atrn.ai/ko/)**
 
-브라우저에서 세 가지 실험을 체험하고 작동 원리를 살펴보세요. 세 실험 모두 소스 코드를 공개합니다.
+브라우저에서 오픈소스 실험 6개를 실행해 보세요. 각 실험에는 재현 예시와 모델의 한계를 담았습니다.
 
 ### 01　Acoustic Studio
 
@@ -50,6 +50,30 @@
 버스 노선을 바꿔 상점과 공공시설이 모두 가까운 정류장을 찾아보세요. 모의실험에서 거리 조건을 비교할 수 있으며 실제 횡단 안전성은 별도로 확인해야 합니다.
 
 **[도시 시뮬레이션 열기 ↗](https://city.atrn.ai/)** · [소스 코드](https://github.com/aetherion-dt/open-city-oss) · [지도·사진 출처](https://github.com/aetherion-dt/open-city-oss/blob/main/docs/notices/README.md)
+
+### 04　Elevator Lab
+
+[![어느 배차 방식이 긴 대기를 줄일까요?](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
+
+**어느 배차 방식이 긴 대기를 줄일까요?** 과부하 900명을 선택하고 잔여 승객 처리를 켜세요. 10분까지 탑승한 사람의 대기시간 95백분위는 도착순이 5초 짧지만, 전원을 포함하면 도착순 2,405초, 구역 우선 2,357초로 순위가 바뀝니다.
+
+**[데모 열기 ↗](https://labs.atrn.ai/demo/elevator-lab/)** · [실험 방법](https://labs.atrn.ai/ko/elevator-lab/) · [소스 코드](https://github.com/aetherion-dt/elevator-lab) · MIT
+
+### 05　Building Failure Lab
+
+[![예비 팬 한 대로 어느 방부터 복구할까요?](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
+
+**예비 팬 한 대로 어느 방부터 복구할까요?** North와 South를 선택하고 Start fails에서 Start succeeds로 바꿔 보세요. 북쪽 급기가 복구되면서 급기가 끊긴 방의 인원이 72명에서 32명으로 줄어듭니다.
+
+**[데모 열기 ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [실험 방법](https://labs.atrn.ai/ko/building-failure-lab/) · [소스 코드](https://github.com/aetherion-dt/building-failure-lab) · MIT
+
+### 06　Building Gym
+
+[![사람이 올 때 냉방을 켜면 얼마나 절약할까요?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
+
+**사람이 올 때 냉방을 켜면 얼마나 절약할까요?** 여름, 시드 42, 용량 6kW 조건에서 재실 기반 냉방은 전력량을 106.27kWh에서 70.57kWh로 줄입니다. 쾌적 범위를 벗어난 재실 시간은 0시간에서 6시간으로 늘어납니다. 온도 센서를 Offline으로 바꿔 보세요.
+
+**[데모 열기 ↗](https://labs.atrn.ai/demo/building-gym/)** · [실험 방법](https://labs.atrn.ai/ko/building-gym/) · [소스 코드](https://github.com/aetherion-dt/building-gym) · MIT
 
 ### 하는 일
 - **설계 파일에서 운영 화면까지.** BIM 모델이 실시간 운영 화면이 됩니다. 설비·센서·알림 위치를 3D로 보여 줍니다.

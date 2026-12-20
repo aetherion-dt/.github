@@ -23,7 +23,7 @@
 
 **[エテリオン研究所を見る ↗](https://labs.atrn.ai/ja/)**
 
-ブラウザで3つの実験を試し、仕組みを学べます。3つの実験すべてのソースコードを公開しています。
+ブラウザで6つのオープンソース実験を試せます。各ガイドには再現手順とモデルの限界をまとめました。
 
 ### 01　Acoustic Studio
 
@@ -50,6 +50,30 @@
 バス路線を変更して、店舗と公共施設の両方に近いバス停を探します。シミュレーションでは距離を比較できますが、実際の横断の安全性は別途確認が必要です。
 
 **[都市シミュレーションを開く ↗](https://city.atrn.ai/)** · [ソースコード](https://github.com/aetherion-dt/open-city-oss) · [地図・写真の出典](https://github.com/aetherion-dt/open-city-oss/blob/main/docs/notices/README.md)
+
+### 04　Elevator Lab
+
+[![長い待ち時間を減らせる配車方式は？](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
+
+**長い待ち時間を減らせる配車方式は？** 「과부하 900명」を選び、全員が乗るまで計算を延長します。10分時点で乗れた人の待ち時間の95パーセンタイルは先着順が5秒短く、全員を含めると先着順2,405秒、ゾーン別2,357秒と逆転します。
+
+**[デモを開く ↗](https://labs.atrn.ai/demo/elevator-lab/)** · [ガイド](https://labs.atrn.ai/ja/elevator-lab/) · [ソースコード](https://github.com/aetherion-dt/elevator-lab) · MIT
+
+### 05　Building Failure Lab
+
+[![予備ファン1台でどの部屋から復旧する？](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
+
+**予備ファン1台でどの部屋から復旧する？** NorthとSouthを選び、Start failsからStart succeedsに切り替えます。北側の給気が復旧し、給気が止まった部屋の人数が72人から32人に減ります。
+
+**[デモを開く ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [ガイド](https://labs.atrn.ai/ja/building-failure-lab/) · [ソースコード](https://github.com/aetherion-dt/building-failure-lab) · MIT
+
+### 06　Building Gym
+
+[![人が来てから冷房を入れるとどうなる？](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
+
+**人が来てから冷房を入れるとどうなる？** 夏、シード42、容量6 kWでは在室に応じた制御で消費電力量が106.27 kWhから70.57 kWhに減り、快適範囲を外れた在室時間は0時間から6時間に増えます。温度信号をOfflineにしてみましょう。
+
+**[デモを開く ↗](https://labs.atrn.ai/demo/building-gym/)** · [ガイド](https://labs.atrn.ai/ja/building-gym/) · [ソースコード](https://github.com/aetherion-dt/building-gym) · MIT
 
 ### 私たちの仕事
 - **設計ファイルから運用画面へ。** BIMモデルがそのまま運用画面になり、設備・センサー・アラートの位置を3Dで示します。

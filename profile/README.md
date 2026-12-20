@@ -23,7 +23,7 @@
 
 **[Explore Aetherion Labs ↗](https://labs.atrn.ai/?lang=en)**
 
-Try three browser experiments and read how they work. All three experiments include links to their source code.
+Explore six open-source experiments in the browser. Each guide includes a reproducible example and the limits of the model.
 
 ### 01　Acoustic Studio
 
@@ -50,6 +50,30 @@ Try three browser experiments and read how they work. All three experiments incl
 Change a bus route and compare which stops are within walking distance of both shops and public facilities. The simulation measures proximity, not crossing safety.
 
 **[Explore the city ↗](https://city.atrn.ai/)** · [Source code](https://github.com/aetherion-dt/open-city-oss) · [Map and image credits](https://github.com/aetherion-dt/open-city-oss/blob/main/docs/notices/README.md)
+
+### 04　Elevator Lab
+
+[![Which dispatch policy cuts long waits?](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
+
+**Which dispatch policy cuts long waits?** Choose the 900-passenger scenario and extend the run. At ten minutes, FIFO leads by five seconds among those already aboard. Including everyone reverses the result. P95 is 2,405 seconds for FIFO and 2,357 for zoning.
+
+**[Open demo ↗](https://labs.atrn.ai/demo/elevator-lab/)** · [Guide](https://labs.atrn.ai/elevator-lab/) · [Source code](https://github.com/aetherion-dt/elevator-lab) · MIT
+
+### 05　Building Failure Lab
+
+[![Which rooms get air back first?](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
+
+**Which rooms get air back first?** Select North and South. Switch from Start fails to Start succeeds. Supply returns to the north branch. The number of occupants without supply air falls from 72 to 32.
+
+**[Open demo ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [Guide](https://labs.atrn.ai/building-failure-lab/) · [Source code](https://github.com/aetherion-dt/building-failure-lab) · MIT
+
+### 06　Building Gym
+
+[![What does delayed cooling save?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
+
+**What does delayed cooling save?** In summer with seed 42 and 6 kW capacity, occupancy control uses 70.57 kWh versus 106.27 kWh. Occupied hours outside the comfort band rise from zero to six. Switch the temperature signal off to test missing readings.
+
+**[Open demo ↗](https://labs.atrn.ai/demo/building-gym/)** · [Guide](https://labs.atrn.ai/building-gym/) · [Source code](https://github.com/aetherion-dt/building-gym) · MIT
 
 ### What we do
 - **From design file to operations.** A BIM model becomes a live operations view: equipment, sensors and alerts located in 3D.
