@@ -73,6 +73,8 @@
 
 **人が来てから冷房を入れるとどうなる？** 夏、シード42、容量6 kWでは在室に応じた制御で消費電力量が106.27 kWhから70.57 kWhに減り、快適範囲を外れた在室時間は0時間から6時間に増えます。温度信号をOfflineにしてみましょう。
 
+[照明シミュレーション（韓国語） · 3D](https://labs.atrn.ai/demo/building-gym/lighting/twin.html) · [48,000](https://labs.atrn.ai/demo/building-gym/lighting/)
+
 **[デモを開く ↗](https://labs.atrn.ai/demo/building-gym/)** · [ガイド](https://labs.atrn.ai/ja/building-gym/) · [ソースコード](https://github.com/aetherion-dt/building-gym) · MIT
 
 ### 私たちの仕事

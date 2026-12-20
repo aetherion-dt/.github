@@ -73,6 +73,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 **What does delayed cooling save?** In summer with seed 42 and 6 kW capacity, occupancy control uses 70.57 kWh versus 106.27 kWh. Occupied hours outside the comfort band rise from zero to six. Switch the temperature signal off to test missing readings.
 
+[Lighting simulation (KO) · 3D](https://labs.atrn.ai/demo/building-gym/lighting/twin.html) · [48,000](https://labs.atrn.ai/demo/building-gym/lighting/)
+
 **[Open demo ↗](https://labs.atrn.ai/demo/building-gym/)** · [Guide](https://labs.atrn.ai/building-gym/) · [Source code](https://github.com/aetherion-dt/building-gym) · MIT
 
 ### What we do
