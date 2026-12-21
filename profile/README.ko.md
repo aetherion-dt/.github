@@ -21,7 +21,7 @@
 
 ## Aetherion Labs
 
-모의 운영 체험 · [세계 10곳 3D 조명](https://labs.atrn.ai/demo/building-gym/lighting/studio.html) · [100층 환기 장애 대응](https://labs.atrn.ai/demo/building-failure-lab/campus/campus.html) · [재실 추정과 관측 누락](https://labs.atrn.ai/demo/occupancy-engine/campus/scale.html?role=desk) · [회의실 600개 검색](https://labs.atrn.ai/demo/room-intelligence/campus/campus.html?role=staff) · [고층 출근 피크](https://labs.atrn.ai/demo/elevator-lab/campus/peak.html) · [공간별 소음 비교](https://acoustic.atrn.ai/rooms/?scale=campus&role=desk) · [단지 운영과 현장 점검](https://city.atrn.ai/?role=desk&scale=100)
+모의 운영 체험 · [세계 10곳 조명 비교](https://labs.atrn.ai/demo/building-gym/lighting/studio.html?site=sg) · [100층 환기 장애 대응](https://labs.atrn.ai/demo/building-failure-lab/campus/campus.html) · [재실 신호 누락 찾기](https://labs.atrn.ai/demo/occupancy-engine/campus/scale.html?role=desk) · [회의실 600개 검색](https://labs.atrn.ai/demo/room-intelligence/campus/campus.html?role=staff) · [고층 출근 피크](https://labs.atrn.ai/demo/elevator-lab/campus/peak.html) · [공간별 소음 비교](https://acoustic.atrn.ai/rooms/?scale=campus&role=desk) · [단지 운영과 현장 점검](https://city.atrn.ai/?role=desk&scale=100)
 
 
 **[에테리온 연구소 둘러보기 ↗](https://labs.atrn.ai/ko/)**
