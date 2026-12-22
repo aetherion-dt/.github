@@ -74,6 +74,8 @@
 
 ### 06　Building Gym
 
+[無人時の照明点検](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=owner#idlePanel) · 消灯までの時間を変え、照明と空調の消費電力量を3Dで比較できます。
+
 [季節別の電力と予測誤差](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=year)。2025年の気象記録を3Dで再生できます。積算電力量を比較し、別途TalTechのメーターとポルトガルの電力使用記録で日別の予測誤差も確認できます。
 
 [24室の照明・冷暖房の消費電力量を比較](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=owner)。時間帯を選ぶと、ピーク時に最も電力を使った部屋を3Dで確認できます。シミュレーションの結果です。
