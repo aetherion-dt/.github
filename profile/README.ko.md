@@ -74,7 +74,7 @@
 
 ### 06　Building Gym
 
-[계절별 전력량과 예측 오차 보기](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=year). 2025년 기상 기록을 3D로 재생하고, 별도로 공개 계량기 두 대에서 하루 사용량 예측 오차를 확인하세요.
+[계절별 전력량과 예측 오차 보기](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=year). 2025년 기상 기록을 3D로 재생하고, 누적 전력량을 비교하세요. 별도의 탈린공대 계량기와 포르투갈 전력 소비 기록으로 하루 사용량 예측 오차도 확인할 수 있습니다.
 
 [24개 공간의 조명·냉난방 전력량을 비교해 보세요.](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=owner) 시간별 막대를 누르면 최대 전력 시점에 가장 많이 사용한 공간을 3D로 볼 수 있습니다. 모의 운영 결과입니다.
 

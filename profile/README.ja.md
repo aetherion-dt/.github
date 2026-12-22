@@ -74,7 +74,7 @@
 
 ### 06　Building Gym
 
-[季節別の電力と予測誤差](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=year)。2025年の気象記録を3Dで再生できます。別途、公開メーター2台で日別予測の誤差も確認できます。
+[季節別の電力と予測誤差](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=year)。2025年の気象記録を3Dで再生できます。積算電力量を比較し、別途TalTechのメーターとポルトガルの電力使用記録で日別の予測誤差も確認できます。
 
 [24室の照明・冷暖房の消費電力量を比較](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=owner)。時間帯を選ぶと、ピーク時に最も電力を使った部屋を3Dで確認できます。シミュレーションの結果です。
 
