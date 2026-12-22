@@ -74,6 +74,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 ### 06　Building Gym
 
+[Compare buildings](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=portfolio) · Find repeated nighttime spikes in office meter data or prioritize simulated lighting faults.
+
 [Check unoccupied rooms in 3D](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=owner#idlePanel) · Compare switch-off delays and replay their effect on lighting and HVAC demand.
 
 [Review seasonal demand and forecast errors](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=year). Replay the 2025 weather record in 3D and compare cumulative electricity use. Check daily forecasts against TalTech meters and independent electricity records from Portugal.

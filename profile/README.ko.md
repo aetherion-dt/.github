@@ -74,6 +74,8 @@
 
 ### 06　Building Gym
 
+[건물별 점검](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=portfolio) · 사무용 건물의 야간 전력 기록과 모의 단지의 조명 장애 우선순위를 각각 확인하세요.
+
 [빈방 점등 점검](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=owner#idlePanel) · 3D에서 소등 대기 시간을 바꿔 조명과 냉난방 전력량을 비교하세요.
 
 [계절별 전력량과 예측 오차 보기](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=year). 2025년 기상 기록을 3D로 재생하고, 누적 전력량을 비교하세요. 별도의 탈린공대 계량기와 포르투갈 전력 소비 기록으로 하루 사용량 예측 오차도 확인할 수 있습니다.

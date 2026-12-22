@@ -74,6 +74,8 @@
 
 ### 06　Building Gym
 
+[建物別の点検](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=portfolio) · オフィスの夜間電力の実測記録と、模擬照明設備の点検順を確認できます。
+
 [無人時の照明点検](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=owner#idlePanel) · 消灯までの時間を変え、照明と空調の消費電力量を3Dで比較できます。
 
 [季節別の電力と予測誤差](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=year)。2025年の気象記録を3Dで再生できます。積算電力量を比較し、別途TalTechのメーターとポルトガルの電力使用記録で日別の予測誤差も確認できます。
