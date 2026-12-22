@@ -68,7 +68,7 @@
 
 [![予備ファン1台でどの部屋から復旧する？](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
 
-**予備ファン1台でどの部屋から復旧する？** 再生すると25分で北側の給気が戻ります。同じ時点で「起動失敗」を選ぶと、給気が止まった部屋の人数が32人から72人に増えます。
+**予備ファン1台でどの部屋から復旧する？** 3D模型を回して講堂を選びます。25分後に予備ファンで北側の給気が戻ります。同じ時点で「起動失敗」を選ぶと、給気が止まった部屋の人数が32人から72人に増えます。
 
 **[デモを開く ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [ガイド](https://labs.atrn.ai/ja/building-failure-lab/) · [ソースコード](https://github.com/aetherion-dt/building-failure-lab) · MIT
 

@@ -68,7 +68,7 @@ Change a bus route and compare which stops are within walking distance of both s
 
 [![Which rooms get air back first?](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
 
-**Which rooms get air back first?** Press Play. At minute 25 the standby fan restores supply to North. Select Start fails at the same time to see how many people lose supply. The affected count rises from 32 to 72.
+**Which rooms get air back first?** Rotate the 3D model and select Forum. At minute 25 the standby fan restores supply to North. Switch to Start fails to compare 32 people without supply with 72 at the same instant.
 
 **[Open demo ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [Guide](https://labs.atrn.ai/building-failure-lab/) · [Source code](https://github.com/aetherion-dt/building-failure-lab) · MIT
 

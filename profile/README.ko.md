@@ -68,7 +68,7 @@
 
 [![예비 팬 한 대로 어느 방부터 복구할까요?](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
 
-**예비 팬 한 대로 어느 방부터 복구할까요?** 재생을 누르면 25분에 북측 급기가 복구됩니다. 같은 시각에 기동 실패를 선택하면 급기가 끊긴 방의 인원이 32명에서 72명으로 늘어납니다.
+**예비 팬 한 대로 어느 방부터 복구할까요?** 3D 모형을 돌려 강당을 선택해 보세요. 25분에 예비 팬이 북측 급기를 복구합니다. 이때 기동 실패를 선택하면 급기가 끊긴 방의 인원이 32명에서 72명으로 늘어납니다.
 
 **[데모 열기 ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [실험 방법](https://labs.atrn.ai/ko/building-failure-lab/) · [소스 코드](https://github.com/aetherion-dt/building-failure-lab) · MIT
 
