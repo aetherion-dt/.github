@@ -60,7 +60,7 @@ Change a bus route and compare which stops are within walking distance of both s
 
 [![Which dispatch policy cuts long waits?](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
 
-**Which dispatch policy cuts long waits?** Choose the 900-passenger scenario and extend the run. At ten minutes, FIFO leads by five seconds among those already aboard. Including everyone reverses the result. P95 is 2,405 seconds for FIFO and 2,357 for zoning.
+**Which dispatch policy cuts long waits?** Choose Overload · 900 and enable Clear remaining riders in Settings. Select 10 min. At ten minutes, FIFO leads by five seconds among those already aboard. Including everyone reverses the result. P95 is 2,405 seconds for FIFO and 2,357 for zoning.
 
 **[Open demo ↗](https://labs.atrn.ai/demo/elevator-lab/)** · [Guide](https://labs.atrn.ai/elevator-lab/) · [Source code](https://github.com/aetherion-dt/elevator-lab) · MIT
 
@@ -68,7 +68,7 @@ Change a bus route and compare which stops are within walking distance of both s
 
 [![Which rooms get air back first?](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
 
-**Which rooms get air back first?** Select North and South. Switch from Start fails to Start succeeds. Supply returns to the north branch. The number of occupants without supply air falls from 72 to 32.
+**Which rooms get air back first?** Press Play. At minute 25 the standby fan restores supply to North. Select Start fails at the same time to see how many people lose supply. The affected count rises from 32 to 72.
 
 **[Open demo ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [Guide](https://labs.atrn.ai/building-failure-lab/) · [Source code](https://github.com/aetherion-dt/building-failure-lab) · MIT
 

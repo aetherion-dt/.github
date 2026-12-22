@@ -60,7 +60,7 @@
 
 [![長い待ち時間を減らせる配車方式は？](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
 
-**長い待ち時間を減らせる配車方式は？** 「과부하 900명」を選び、全員が乗るまで計算を延長します。10分時点で乗れた人の待ち時間の95パーセンタイルは先着順が5秒短く、全員を含めると先着順2,405秒、ゾーン別2,357秒と逆転します。
+**長い待ち時間を減らせる配車方式は？** 「過負荷・900」を選び、運行設定で「全員の降車まで延長」を有効にして「10分時点」を押します。10分時点で乗れた人の待ち時間の95パーセンタイルは先着順が5秒短く、全員を含めると先着順2,405秒、ゾーン別2,357秒と逆転します。
 
 **[デモを開く ↗](https://labs.atrn.ai/demo/elevator-lab/)** · [ガイド](https://labs.atrn.ai/ja/elevator-lab/) · [ソースコード](https://github.com/aetherion-dt/elevator-lab) · MIT
 
@@ -68,7 +68,7 @@
 
 [![予備ファン1台でどの部屋から復旧する？](https://labs.atrn.ai/building-failure-lab.png)](https://labs.atrn.ai/demo/building-failure-lab/)
 
-**予備ファン1台でどの部屋から復旧する？** NorthとSouthを選び、Start failsからStart succeedsに切り替えます。北側の給気が復旧し、給気が止まった部屋の人数が72人から32人に減ります。
+**予備ファン1台でどの部屋から復旧する？** 再生すると25分で北側の給気が戻ります。同じ時点で「起動失敗」を選ぶと、給気が止まった部屋の人数が32人から72人に増えます。
 
 **[デモを開く ↗](https://labs.atrn.ai/demo/building-failure-lab/)** · [ガイド](https://labs.atrn.ai/ja/building-failure-lab/) · [ソースコード](https://github.com/aetherion-dt/building-failure-lab) · MIT
 
