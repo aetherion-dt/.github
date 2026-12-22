@@ -74,6 +74,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 ### 06　Building Gym
 
+[Review seasonal demand and forecast errors](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=year). Replay the 2025 weather record in 3D and compare a separate daily forecast with readings from two meters.
+
 [Compare lighting, heating and cooling electricity](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=owner) across 24 simulated rooms. Pick an hour to inspect the room with the highest demand at the peak minute.
 
 [![What does delayed cooling save?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
