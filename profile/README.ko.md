@@ -74,6 +74,8 @@
 
 ### 06　Building Gym
 
+[24개 공간의 조명·냉난방 전력량을 비교해 보세요.](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=owner) 시간별 막대를 누르면 최대 전력 시점에 가장 많이 사용한 공간을 3D로 볼 수 있습니다. 모의 운영 결과입니다.
+
 [![사람이 올 때 냉방을 켜면 얼마나 절약할까요?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
 
 **사람이 올 때 냉방을 켜면 얼마나 절약할까요?** 여름, 시드 42, 용량 6kW 조건에서 재실 기반 냉방은 전력량을 106.27kWh에서 70.57kWh로 줄입니다. 쾌적 범위를 벗어난 재실 시간은 0시간에서 6시간으로 늘어납니다. 온도 센서를 Offline으로 바꿔 보세요.

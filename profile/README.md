@@ -74,6 +74,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 ### 06　Building Gym
 
+[Compare lighting, heating and cooling electricity](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=owner) across 24 simulated rooms. Pick an hour to inspect the room with the highest demand at the peak minute.
+
 [![What does delayed cooling save?](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
 
 **What does delayed cooling save?** In summer with seed 42 and 6 kW capacity, occupancy control uses 70.57 kWh versus 106.27 kWh. Occupied hours outside the comfort band rise from zero to six. Switch the temperature signal off to test missing readings.

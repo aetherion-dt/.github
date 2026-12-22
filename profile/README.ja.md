@@ -74,6 +74,8 @@
 
 ### 06　Building Gym
 
+[24室の照明・冷暖房の消費電力量を比較](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=owner)。時間帯を選ぶと、ピーク時に最も電力を使った部屋を3Dで確認できます。シミュレーションの結果です。
+
 [![人が来てから冷房を入れるとどうなる？](https://labs.atrn.ai/building-gym.png)](https://labs.atrn.ai/demo/building-gym/)
 
 **人が来てから冷房を入れるとどうなる？** 夏、シード42、容量6 kWでは在室に応じた制御で消費電力量が106.27 kWhから70.57 kWhに減り、快適範囲を外れた在室時間は0時間から6時間に増えます。温度信号をOfflineにしてみましょう。
