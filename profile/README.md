@@ -19,12 +19,12 @@
 
 ---
 
-## Aetherion Labs
+## Aetherion Open Source
 
 Simulated operations · [Compare lighting at 10 sites](https://labs.atrn.ai/demo/building-gym/lighting/studio.html?site=sg) · [Ventilation across 100 floors](https://labs.atrn.ai/demo/building-failure-lab/campus/campus.html) · [Find missing occupancy data](https://labs.atrn.ai/demo/occupancy-engine/campus/scale.html?role=desk) · [Search 600 meeting rooms](https://labs.atrn.ai/demo/room-intelligence/campus/campus.html?role=staff) · [Morning elevator demand](https://labs.atrn.ai/demo/elevator-lab/campus/peak.html) · [Compare room noise](https://acoustic.atrn.ai/rooms/?scale=campus&role=desk) · [District operations and inspections](https://city.atrn.ai/?role=desk&scale=100)
 
 
-**[Explore Aetherion Labs ↗](https://labs.atrn.ai/?lang=en)**
+**[Explore Aetherion Open Source ↗](https://labs.atrn.ai/?lang=en)**
 
 Explore eight open-source experiments in the browser. Each guide includes a reproducible example and the limits of the model.
 
