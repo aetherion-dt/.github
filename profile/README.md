@@ -56,6 +56,8 @@ Change a bus route and compare which stops are within walking distance of both s
 
 ### 04　Elevator Lab
 
+[Replay elevator queues by dispatch policy](https://labs.atrn.ai/demo/elevator-lab/?lang=en)
+
 [![Which dispatch policy cuts long waits?](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
 
 **Which dispatch policy cuts long waits?** Choose the 900-passenger scenario and extend the run. At ten minutes, FIFO leads by five seconds among those already aboard. Including everyone reverses the result. P95 is 2,405 seconds for FIFO and 2,357 for zoning.
@@ -73,6 +75,8 @@ Change a bus route and compare which stops are within walking distance of both s
 [Air Quality Replay · What if the hood starts late?](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
 
 ### 06　Building Gym
+
+[Check weekend and holiday forecasts](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=year#calendarReview) · [Compare HVAC fault and normal periods](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=portfolio&review=hvac)
 
 [Compare buildings](https://labs.atrn.ai/demo/building-gym/operations/?lang=en&role=portfolio) · Find repeated nighttime spikes in office meter data or prioritize simulated lighting faults.
 

@@ -56,6 +56,8 @@
 
 ### 04　Elevator Lab
 
+[エレベーターの配車別に待ち行列を再生](https://labs.atrn.ai/demo/elevator-lab/?lang=ja)
+
 [![長い待ち時間を減らせる配車方式は？](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
 
 **長い待ち時間を減らせる配車方式は？** 「과부하 900명」を選び、全員が乗るまで計算を延長します。10分時点で乗れた人の待ち時間の95パーセンタイルは先着順が5秒短く、全員を含めると先着順2,405秒、ゾーン別2,357秒と逆転します。
@@ -73,6 +75,8 @@
 [Air Quality Replay · 厨房のフードを遅らせたら？](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
 
 ### 06　Building Gym
+
+[週末・祝日の電力予測を検証](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=year#calendarReview) · [空調の異常時と正常時の実測比較](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=portfolio&review=hvac)
 
 [建物別の点検](https://labs.atrn.ai/demo/building-gym/operations/?lang=ja&role=portfolio) · オフィスの夜間電力の実測記録と、模擬照明設備の点検順を確認できます。
 

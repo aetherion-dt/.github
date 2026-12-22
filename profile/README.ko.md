@@ -56,6 +56,8 @@
 
 ### 04　Elevator Lab
 
+[승강기 배차 방식별 대기열 재생](https://labs.atrn.ai/demo/elevator-lab/?lang=ko)
+
 [![어느 배차 방식이 긴 대기를 줄일까요?](https://labs.atrn.ai/elevator-lab.png)](https://labs.atrn.ai/demo/elevator-lab/)
 
 **어느 배차 방식이 긴 대기를 줄일까요?** 과부하 900명을 선택하고 잔여 승객 처리를 켜세요. 10분까지 탑승한 사람의 대기시간 95백분위는 도착순이 5초 짧지만, 전원을 포함하면 도착순 2,405초, 구역 우선 2,357초로 순위가 바뀝니다.
@@ -73,6 +75,8 @@
 [Air Quality Replay · 조리실 후드를 늦게 켜면?](https://labs.atrn.ai/demo/building-failure-lab/air-replay/) · [GitHub](https://github.com/aetherion-dt/building-failure-lab/tree/main/air-replay)
 
 ### 06　Building Gym
+
+[주말·공휴일 전력 예측 검증](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=year#calendarReview) · [냉난방 장애와 정상 기간의 실측 비교](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=portfolio&review=hvac)
 
 [건물별 점검](https://labs.atrn.ai/demo/building-gym/operations/?lang=ko&role=portfolio) · 사무용 건물의 야간 전력 기록과 모의 단지의 조명 장애 우선순위를 각각 확인하세요.
 
